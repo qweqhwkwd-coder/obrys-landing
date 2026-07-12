@@ -402,3 +402,87 @@ img{max-width:100%;height:auto;display:block}
   }
   .recognition__item:first-child{ border-left:none; padding-left:0; }
 }
+
+/* ---------- Contact ---------- */
+#contact{ padding-block:clamp(4rem,10vw,7rem) clamp(6rem,14vw,9rem); border-top:1px solid var(--line); }
+#contact h2{ max-width:34ch; margin:0 0 1rem; }
+#contact > p:not(.util){ max-width:54ch; margin:0 0 3rem; color:var(--muted); }
+
+.contact__grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:clamp(2.5rem,6vw,4rem);
+}
+
+.contact__value-prop{
+  max-width:42ch;
+  margin:0 0 2rem;
+  font-size:clamp(1.0625rem,1.4vw,1.1875rem);
+  color:var(--text);
+}
+
+.contact__direct{
+  display:flex; flex-direction:column; gap:1.1rem;
+  margin:0 0 2rem;
+  padding-top:1.5rem;
+  border-top:1px solid var(--line);
+}
+.contact__direct-item{ display:flex; flex-direction:column; gap:.3rem; margin:0; }
+.contact__direct-item dd{ margin:0; }
+.contact__direct-item a{
+  font-size:clamp(1rem,1.3vw,1.125rem);
+  color:var(--text); text-decoration:none;
+}
+.contact__direct-item a:hover{ color:var(--accent); }
+
+.contact__promise{ margin:0; color:var(--brass); }
+
+.contact__form{ display:flex; flex-direction:column; gap:1.5rem; }
+
+.visually-hidden-field{
+  position:absolute;
+  width:1px; height:1px;
+  overflow:hidden;
+  clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;
+  left:-9999px;
+}
+
+.form-field{ display:flex; flex-direction:column; gap:.5rem; }
+.form-field label{
+  font-family:"Space Mono",monospace; font-size:var(--fs-util);
+  text-transform:uppercase; letter-spacing:.08em;
+  color:var(--muted);
+}
+.form-field input,
+.form-field select,
+.form-field textarea{
+  width:100%;
+  background:var(--surface); color:var(--text);
+  border:1px solid var(--line); border-radius:0;
+  padding:.85em 1em;
+  font-family:"Instrument Sans",system-ui,sans-serif; font-size:var(--fs-body);
+}
+.form-field textarea{ resize:vertical; min-height:8rem; }
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible{
+  outline:2px solid var(--accent); outline-offset:2px; border-color:var(--accent);
+}
+
+.form-error{
+  margin:0; min-height:1.2em;
+  font-family:"Space Mono",monospace; font-size:var(--fs-util);
+  color:var(--accent);
+}
+
+.contact__status{
+  margin:0; min-height:1.2em;
+  font-family:"Space Mono",monospace; font-size:var(--fs-util);
+  text-transform:uppercase; letter-spacing:.08em;
+  color:var(--muted);
+}
+
+@media (min-width:720px){
+  .contact__grid{ grid-template-columns:5fr 7fr; align-items:start; gap:clamp(3rem,6vw,5rem); }
+}

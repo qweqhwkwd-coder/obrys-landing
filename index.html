@@ -295,6 +295,69 @@
     <p class="util">Contact</p>
     <h2>Start with a conversation.</h2>
     <p>Tell us about the site, the brief and the timeline — we'll take it from there.</p>
+
+    <div class="contact__grid">
+      <div class="contact__info">
+        <p class="contact__value-prop">OBRYS designs the line between inside and out — residential, commercial and public spaces that hold up under real use. Send us the brief and we'll tell you honestly whether we're the right studio for it.</p>
+
+        <dl class="contact__direct">
+          <div class="contact__direct-item">
+            <dt class="util">Phone</dt>
+            <dd><a href="tel:+380441234567">+380 44 123 4567</a></dd>
+          </div>
+          <div class="contact__direct-item">
+            <dt class="util">Email</dt>
+            <dd><a href="mailto:hello@obrys.example">hello@obrys.example</a></dd>
+          </div>
+          <div class="contact__direct-item">
+            <dt class="util">Telegram</dt>
+            <dd><a href="https://t.me/obrys_studio" target="_blank" rel="noopener noreferrer">@obrys_studio</a></dd>
+          </div>
+        </dl>
+
+        <p class="util contact__promise">We reply within 1 business day.</p>
+      </div>
+
+      <form name="lead" method="POST" action="/api/lead" class="contact__form" novalidate>
+        <p class="visually-hidden-field">
+          <label for="bot-field" aria-hidden="true">Leave this field blank</label>
+          <input type="text" id="bot-field" name="bot-field" tabindex="-1" autocomplete="off">
+        </p>
+
+        <div class="form-field">
+          <label for="lead-name">Name</label>
+          <input type="text" id="lead-name" name="name" autocomplete="name" aria-describedby="lead-name-error">
+          <p class="form-error" id="lead-name-error" data-error="name"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-email">Email</label>
+          <input type="email" id="lead-email" name="email" autocomplete="email" aria-describedby="lead-email-error">
+          <p class="form-error" id="lead-email-error" data-error="email"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-project-type">Project type</label>
+          <select id="lead-project-type" name="projectType" aria-describedby="lead-project-type-error">
+            <option value="">Choose a project type</option>
+            <option value="residential">Residential</option>
+            <option value="commercial">Commercial</option>
+            <option value="interior">Interior</option>
+            <option value="other">Other</option>
+          </select>
+          <p class="form-error" id="lead-project-type-error" data-error="projectType"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-message">Message</label>
+          <textarea id="lead-message" name="message" rows="4" aria-describedby="lead-message-error"></textarea>
+          <p class="form-error" id="lead-message-error" data-error="message"></p>
+        </div>
+
+        <button type="submit" class="btn btn--cta">Start a project</button>
+        <p class="contact__status" data-form-status aria-live="polite"></p>
+      </form>
+    </div>
   </section>
 
 </main>
