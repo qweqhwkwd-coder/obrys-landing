@@ -16,29 +16,37 @@ Downloaded at `?auto=format&fit=crop&w=2200&q=75` (2200×1467, landscape JPEG).
 | `obolon-waterline.jpg` | Jisang Jung ([@stopsang](https://unsplash.com/@stopsang)) | https://unsplash.com/photos/modern-building-with-glass-facade-reflecting-in-water-2CMYxUYlwqM | Unsplash |
 | `kontraktova-loft.jpg` | Craftsman Concrete Floors ([@craftsmanconcrete_official](https://unsplash.com/@craftsmanconcrete_official)) | https://unsplash.com/photos/empty-modern-warehouse-interior-with-polished-concrete-floor-3lkaszxWfGc | Unsplash |
 
-## Notes on fit / approximations
+## Notes on fit / captions
 
-- **hero.jpg** — dark, moody nighttime shot of white concrete pillars/structural forms
-  against a night sky. Strong contrast, legible for a light wordmark overlay. Real
-  location is unspecified (not Kyiv) — approximation per brief.
-- **podil-riverhouse.jpg** — pair of dark-clad modern houses on an open field under a
-  moody overcast Nordic sky (Iceland). Editorial, soft light, dark cladding — replaces an
-  earlier bright real-estate-looking shot per coordinator review. Not literally Kyiv.
-- **sikorsky-lounge.jpg** — real airport-corridor interior (not literally a lounge) with
-  a sleek, minimal, terminal-like architectural feel — matches the brief's intent.
-- **lypky-atelier.jpg** — minimalist contemporary living room with fireplace; refined,
-  neutral-toned interior — good stand-in for "atelier."
-- **trukhaniv-pavilion.jpg** — National Museum of Korea (Seoul): contemporary concrete
-  cultural building with a large skylight opening, subdued neutral light, landscape.
-  Replaces an earlier shot that was the recognizable US Capitol dome (rejected in review).
-  A cultural institution but not a bright-touristy global landmark. Not timber; concrete
-  civic structure.
-- **obolon-waterline.jpg** — Gangneung City Art Museum, South Korea: modern glass-facade
-  building reflecting in water — a museum rather than a residential tower, used as the
-  closest available "waterfront architecture" approximation.
-- **kontraktova-loft.jpg** — large industrial space with polished concrete floor and
-  abundant natural light from high openings — strong loft-interior match; not a literal
-  converted apartment loft.
+Captions were rewritten (2026-07-12) so each one honestly matches what is actually in the
+frame, instead of asserting a specific Kyiv location the stock photo visibly contradicts.
+The image **filenames are kept as-is** (slugs like `podil-riverhouse`) to avoid
+regenerating the avif/webp/jpg derivatives — only the on-page name/meta/alt/JSON-LD text
+changed. Slug → displayed caption:
+
+- **hero.jpg** — dark, grainy nighttime shot of a **classical Corinthian colonnade**.
+  Used purely as a moody atmospheric backdrop behind the OBRYS wordmark (decorative,
+  `alt=""`). Real location unspecified. Candidate for replacement if a modern hero is
+  wanted, but reads fine as an abstract "architecture/threshold" texture.
+- **podil-riverhouse.jpg** → **"Verkhovyna Retreat" · Carpathians, Ukraine · Residential.**
+  Black timber-clad cabins with pale metal roofs in a highland meadow below snow-dusted
+  mountains (shot in Iceland). Re-homed to the Carpathians because Kyiv is flat — the
+  snowy peaks made "Podil riverside" absurd.
+- **sikorsky-lounge.jpg** → **"Meridian Terminal" · International · Commercial.** A real
+  airport concourse with a moving walkway and a sculptural latticework ceiling. Visible
+  **East-Asian (Chinese) signage** in the frame, so it is presented as an international
+  commission rather than "Zhuliany, Kyiv."
+- **trukhaniv-pavilion.jpg** → **"Pechersk Atrium" · Pechersk, Kyiv · Public.** National
+  Museum of Korea (Seoul): a bright cultural atrium with a glazed roof and a stone wall of
+  triangular recesses. No visible location markers, so it stays in Kyiv as a civic atrium.
+- **lypky-atelier.jpg** → **"Lypky Residence" · Lypky, Kyiv · Interior.** Warm minimalist
+  living room with a stone fireplace — genuinely matches; the strongest fit of the set.
+- **obolon-waterline.jpg** → **"Obolon Reflection" · Obolon, Kyiv · Cultural.** Gangneung
+  City Art Museum, South Korea: a white glass-facade gallery mirrored in a reflecting pool.
+  Recategorised from "Residential" to "Cultural" since it is clearly a gallery, not housing.
+- **kontraktova-loft.jpg** → **"Kontraktova Depot" · Podil, Kyiv · Adaptive Reuse.** A vast
+  empty industrial hall with exposed steel trusses and a resin floor — reframed as an
+  adaptive-reuse shell rather than a styled apartment "loft."
 
 ## Rejected candidates (for the record)
 
