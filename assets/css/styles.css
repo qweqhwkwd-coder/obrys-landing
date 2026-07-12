@@ -1,6 +1,6 @@
 :root {
   --graphite:#1A1917; --concrete:#2A2724; --plaster:#EDE8E0;
-  --stone:#A39A8C; --brass:#B08D4F; --line:rgba(237,232,224,0.12);
+  --stone:#A39A8C; --brass:#B08D4F; --brass-rgb:176,141,79; --line:rgba(237,232,224,0.12);
   --bg:var(--graphite); --surface:var(--concrete);
   --text:var(--plaster); --muted:var(--stone); --accent:var(--brass);
   --fs-display:clamp(3rem,9vw,8rem); --fs-h2:clamp(1.75rem,4vw,3rem);
@@ -104,7 +104,7 @@ img{max-width:100%;height:auto;display:block}
 .hero__backdrop{
   position:absolute; inset:0; z-index:-1;
   background:
-    radial-gradient(120% 90% at 78% 8%, rgba(176,141,79,0.28), transparent 55%),
+    radial-gradient(120% 90% at 78% 8%, rgba(var(--brass-rgb),0.28), transparent 55%),
     linear-gradient(155deg, var(--graphite) 0%, var(--concrete) 62%, var(--graphite) 100%);
 }
 .hero__inner{ padding-block:clamp(6rem,18vw,10rem) clamp(3rem,8vw,5rem); }
