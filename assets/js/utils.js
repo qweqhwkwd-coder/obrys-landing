@@ -1,9 +1,11 @@
 export function formatLevel(index, step = 3.5) {
   const v = index * step;
   if (v === 0) return "±0.00";
-  const intPart = String(Math.floor(Math.abs(v))).padStart(2, "0");
-  const dec = Math.round((Math.abs(v) % 1) * 100).toString().padStart(2, "0");
-  return `+${intPart}.${dec}`;
+  const sign = v < 0 ? "-" : "+";
+  const cents = Math.round(Math.abs(v) * 100);
+  const intPart = String(Math.floor(cents / 100)).padStart(2, "0");
+  const dec = String(cents % 100).padStart(2, "0");
+  return `${sign}${intPart}.${dec}`;
 }
 
 export function validateLead({ name, email, projectType, message }) {
