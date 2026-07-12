@@ -3,11 +3,20 @@
   --stone:#A39A8C; --brass:#B08D4F; --brass-rgb:176,141,79; --line:rgba(237,232,224,0.12);
   --bg:var(--graphite); --surface:var(--concrete);
   --text:var(--plaster); --muted:var(--stone); --accent:var(--brass);
+  /* --brass-ink: brass used as body text (not backgrounds/borders). Same as --brass by
+     default; overridden in light theme only, since raw brass fails 4.5:1 on a light bg. */
+  --brass-ink:var(--brass);
   --fs-display:clamp(3rem,9vw,8rem); --fs-h2:clamp(1.75rem,4vw,3rem);
   --fs-body:1.0625rem; --fs-util:0.8125rem;
   --maxw:1280px; --gutter:clamp(1.25rem,4vw,4rem);
 }
-:root[data-theme="light"]{ --bg:var(--plaster); --surface:#F6F2EB; --text:var(--graphite); --muted:#6B6357; }
+:root[data-theme="light"]{
+  --bg:var(--plaster); --surface:#F6F2EB; --text:var(--graphite); --muted:#6B6357;
+  /* Darkened brass (same hue/sat, lower lightness) — raw --brass is ~2.5:1 on this bg
+     (fails AA); this hits ~5.8:1 on --bg and ~6.4:1 on --surface. Left --brass/--accent
+     untouched so .btn--cta (dark text on brass fill) keeps its existing contrast. */
+  --brass-ink:#6A552F;
+}
 *{box-sizing:border-box} html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--text);
@@ -52,6 +61,17 @@ img{max-width:100%;height:auto;display:block}
   color:var(--muted); text-decoration:none;
 }
 .site-nav__lang:hover{ color:var(--accent); }
+
+.theme-toggle{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:2.25rem; height:2.25rem; padding:0;
+  background:transparent; border:1px solid var(--line); border-radius:0;
+  color:var(--text); cursor:pointer;
+}
+.theme-toggle:hover{ color:var(--accent); border-color:var(--accent); }
+.theme-toggle__icon{ display:none; width:1.05rem; height:1.05rem; }
+:root[data-theme="dark"] .theme-toggle__icon--sun{ display:block; }
+:root[data-theme="light"] .theme-toggle__icon--moon{ display:block; }
 
 .btn{
   display:inline-flex; align-items:center; justify-content:center;
@@ -144,7 +164,7 @@ img{max-width:100%;height:auto;display:block}
   transition:color .15s ease, opacity .15s ease;
 }
 .datum-tick.is-active{
-  color:var(--brass);
+  color:var(--brass-ink);
   opacity:1;
 }
 @media (prefers-reduced-motion:reduce){
@@ -319,7 +339,7 @@ img{max-width:100%;height:auto;display:block}
   border-bottom:1px solid var(--line);
 }
 .approach__step:last-child{ border-bottom:none; }
-.approach__num{ margin:0 0 .75rem; color:var(--brass); }
+.approach__num{ margin:0 0 .75rem; color:var(--brass-ink); }
 .approach__title{
   margin:0 0 .5rem;
   font-size:clamp(1.0625rem,1.6vw,1.25rem);
@@ -437,7 +457,7 @@ img{max-width:100%;height:auto;display:block}
 }
 .contact__direct-item a:hover{ color:var(--accent); }
 
-.contact__promise{ margin:0; color:var(--brass); }
+.contact__promise{ margin:0; color:var(--brass-ink); }
 
 .contact__form{ display:flex; flex-direction:column; gap:1.5rem; }
 
@@ -475,7 +495,7 @@ img{max-width:100%;height:auto;display:block}
 .form-error{
   margin:0; min-height:1.2em;
   font-family:"Space Mono",monospace; font-size:var(--fs-util);
-  color:var(--accent);
+  color:var(--brass-ink);
 }
 
 .contact__status{
