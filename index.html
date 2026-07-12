@@ -50,54 +50,63 @@
 
 <main>
 
-  <section id="hero" class="container">
-    <h1>OBRYS</h1>
-    <p>We design the line between inside and out — architecture and interiors, Kyiv.</p>
+  <section id="hero" class="hero" data-level>
+    <!-- TODO(Task 14): replace CSS backdrop with optimized <picture> hero photo + preload -->
+    <div class="hero__backdrop" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <p class="util hero__datum-marker">±0.00</p>
+      <p class="util hero__eyebrow">Architecture &amp; Interior · Kyiv</p>
+      <h1>OBRYS</h1>
+      <p class="hero__lede">We design the line between inside and out — architecture and interiors that hold up under real use.</p>
+      <a class="btn btn--cta" href="#contact">Start a project</a>
+    </div>
   </section>
 
-  <section id="manifesto" class="container">
+  <section id="manifesto" class="container" data-level>
     <p class="util">Manifesto</p>
     <h2>Every threshold is a decision.</h2>
     <p>OBRYS treats the boundary between inside and outside as the most important line in a building, and draws it with intent.</p>
   </section>
 
-  <section id="trust" class="container">
+  <section id="trust" class="container" data-level>
     <p class="util">Trusted By</p>
     <h2>Built on projects that speak for themselves.</h2>
     <p>Developers, studios and private clients across Kyiv work with OBRYS for spaces that hold up under real use.</p>
   </section>
 
-  <section id="works" class="container">
+  <section id="works" class="container" data-level>
     <p class="util">Selected Works</p>
     <h2>A line drawn through each project.</h2>
     <p>A short survey of recent residential, commercial and public work.</p>
   </section>
 
-  <section id="approach" class="container">
+  <section id="approach" class="container" data-level>
     <p class="util">Approach</p>
     <h2>How we work, from site to detail.</h2>
     <p>A process built around listening first, then removing everything that isn't necessary.</p>
   </section>
 
-  <section id="testimonials" class="container">
+  <section id="testimonials" class="container" data-level>
     <p class="util">Client Voices</p>
     <h2>What it's like to build with OBRYS.</h2>
     <p>Notes from the people who lived through the process.</p>
   </section>
 
-  <section id="recognition" class="container">
+  <section id="recognition" class="container" data-level>
     <p class="util">Recognition</p>
     <h2>Noticed for the same reasons clients return.</h2>
     <p>Selected mentions and honours from the architecture and design community.</p>
   </section>
 
-  <section id="contact" class="container">
+  <section id="contact" class="container" data-level>
     <p class="util">Contact</p>
     <h2>Start with a conversation.</h2>
     <p>Tell us about the site, the brief and the timeline — we'll take it from there.</p>
   </section>
 
 </main>
+
+<aside class="datum" data-datum aria-hidden="true"></aside>
 
 <footer class="site-footer">
   <div class="container">
