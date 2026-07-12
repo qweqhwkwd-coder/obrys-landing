@@ -3,8 +3,10 @@ import { initNav } from "./nav.js";
 import { initDatum } from "./datum.js";
 import { initReveal } from "./reveal.js";
 import { initForm } from "./form.js";
+import { initStickyCta } from "./sticky-cta.js";
 
 initNav();
 initDatum();
 initReveal();
 initForm();
+initStickyCta();
