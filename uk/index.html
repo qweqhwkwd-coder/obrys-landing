@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700&family=Instrument+Sans:wght@400;500&family=Space+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="preload" as="image" href="../assets/img/hero-1920.jpg" imagesrcset="../assets/img/hero-1280.avif 1280w, ../assets/img/hero-1920.avif 1920w, ../assets/img/hero-2200.avif 2200w" imagesizes="100vw" type="image/avif" fetchpriority="high">
 <title>OBRYS — студія архітектури та інтер'єрів, Київ</title>
 <meta name="description" content="OBRYS — київська студія архітектури та інтер'єрів, що проєктує межу між «всередині» й «зовні»: житлові, комерційні та громадські простори.">
 <link rel="canonical" href="https://obrys.example/uk/">
@@ -65,7 +66,11 @@
 <main>
 
   <section id="hero" class="hero" data-level>
-    <!-- TODO(Task 14): replace CSS backdrop with optimized <picture> hero photo + preload -->
+    <picture class="hero__media" aria-hidden="true">
+      <source type="image/avif" srcset="../assets/img/hero-1280.avif 1280w, ../assets/img/hero-1920.avif 1920w, ../assets/img/hero-2200.avif 2200w" sizes="100vw">
+      <source type="image/webp" srcset="../assets/img/hero-1280.webp 1280w, ../assets/img/hero-1920.webp 1920w, ../assets/img/hero-2200.webp 2200w" sizes="100vw">
+      <img class="hero__img" src="../assets/img/hero-1920.jpg" srcset="../assets/img/hero-1280.jpg 1280w, ../assets/img/hero-1920.jpg 1920w, ../assets/img/hero-2200.jpg 2200w" sizes="100vw" width="2200" height="1467" alt="" fetchpriority="high" decoding="async">
+    </picture>
     <div class="hero__backdrop" aria-hidden="true"></div>
     <div class="container hero__inner">
       <p class="util hero__datum-marker">±0.00</p>
@@ -114,8 +119,11 @@
     <div class="works__grid">
 
       <article class="work work--1" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/podil-riverhouse-640.avif 640w, ../assets/img/podil-riverhouse-960.avif 960w, ../assets/img/podil-riverhouse-1280.avif 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/podil-riverhouse-640.webp 640w, ../assets/img/podil-riverhouse-960.webp 960w, ../assets/img/podil-riverhouse-1280.webp 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw">
+          <img src="../assets/img/podil-riverhouse-960.jpg" srcset="../assets/img/podil-riverhouse-640.jpg 640w, ../assets/img/podil-riverhouse-960.jpg 960w, ../assets/img/podil-riverhouse-1280.jpg 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw" width="1280" height="848" loading="lazy" decoding="async" alt="Podil Riverhouse — два будинки з темним дерев'яним фасадом на відкритій прибережній ділянці під похмурим небом.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Podil Riverhouse</h3>
           <p class="util work__meta">2024 · Поділ, Київ · Житловий</p>
@@ -133,8 +141,11 @@
       </article>
 
       <article class="work work--2" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/sikorsky-lounge-640.avif 640w, ../assets/img/sikorsky-lounge-960.avif 960w, ../assets/img/sikorsky-lounge-1280.avif 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/sikorsky-lounge-640.webp 640w, ../assets/img/sikorsky-lounge-960.webp 960w, ../assets/img/sikorsky-lounge-1280.webp 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw">
+          <img src="../assets/img/sikorsky-lounge-960.jpg" srcset="../assets/img/sikorsky-lounge-640.jpg 640w, ../assets/img/sikorsky-lounge-960.jpg 960w, ../assets/img/sikorsky-lounge-1280.jpg 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw" width="1280" height="854" loading="lazy" decoding="async" alt="Sikorsky Terminal Lounge — лаконічний термінальний коридор з рухомою доріжкою та скульптурною архітектурою стелі.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Sikorsky Terminal Lounge</h3>
           <p class="util work__meta">2025 · Жуляни, Київ · Комерційний</p>
@@ -152,8 +163,11 @@
       </article>
 
       <article class="work work--3" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/trukhaniv-pavilion-640.avif 640w, ../assets/img/trukhaniv-pavilion-960.avif 960w, ../assets/img/trukhaniv-pavilion-1280.avif 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/trukhaniv-pavilion-640.webp 640w, ../assets/img/trukhaniv-pavilion-960.webp 960w, ../assets/img/trukhaniv-pavilion-1280.webp 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw">
+          <img src="../assets/img/trukhaniv-pavilion-960.jpg" srcset="../assets/img/trukhaniv-pavilion-640.jpg 640w, ../assets/img/trukhaniv-pavilion-960.jpg 960w, ../assets/img/trukhaniv-pavilion-1280.jpg 1280w" sizes="(min-width: 1280px) 460px, (min-width: 720px) 40vw, 100vw" width="1280" height="851" loading="lazy" decoding="async" alt="Trukhaniv Pavilion — громадський павільйон з бетону з великим світловим ліхтарем, що м'яко освітлює простір.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Trukhaniv Pavilion</h3>
           <p class="util work__meta">2022 · острів Труханів, Київ · Громадський</p>
@@ -171,8 +185,11 @@
       </article>
 
       <article class="work work--4" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/lypky-atelier-640.avif 640w, ../assets/img/lypky-atelier-960.avif 960w, ../assets/img/lypky-atelier-1280.avif 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/lypky-atelier-640.webp 640w, ../assets/img/lypky-atelier-960.webp 960w, ../assets/img/lypky-atelier-1280.webp 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw">
+          <img src="../assets/img/lypky-atelier-960.jpg" srcset="../assets/img/lypky-atelier-640.jpg 640w, ../assets/img/lypky-atelier-960.jpg 960w, ../assets/img/lypky-atelier-1280.jpg 1280w" sizes="(min-width: 1280px) 660px, (min-width: 720px) 55vw, 100vw" width="1280" height="854" loading="lazy" decoding="async" alt="Lypky Atelier — мінімалістичний інтер'єр зі скульптурним каміном і стриманими, вишуканими матеріалами.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Lypky Atelier</h3>
           <p class="util work__meta">2023 · Липки, Київ · Інтер'єр</p>
@@ -190,8 +207,11 @@
       </article>
 
       <article class="work work--5" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/obolon-waterline-640.avif 640w, ../assets/img/obolon-waterline-960.avif 960w, ../assets/img/obolon-waterline-1280.avif 1280w" sizes="(min-width: 1280px) 360px, (min-width: 720px) 32vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/obolon-waterline-640.webp 640w, ../assets/img/obolon-waterline-960.webp 960w, ../assets/img/obolon-waterline-1280.webp 1280w" sizes="(min-width: 1280px) 360px, (min-width: 720px) 32vw, 100vw">
+          <img src="../assets/img/obolon-waterline-960.jpg" srcset="../assets/img/obolon-waterline-640.jpg 640w, ../assets/img/obolon-waterline-960.jpg 960w, ../assets/img/obolon-waterline-1280.jpg 1280w" sizes="(min-width: 1280px) 360px, (min-width: 720px) 32vw, 100vw" width="1280" height="854" loading="lazy" decoding="async" alt="Obolon Waterline — будівля зі скляним фасадом, що відображається у нерухомій воді набережної.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Obolon Waterline</h3>
           <p class="util work__meta">2023 · Оболонь, Київ · Житловий</p>
@@ -209,8 +229,11 @@
       </article>
 
       <article class="work work--6" data-reveal tabindex="0">
-        <!-- TODO(Task 14): swap this CSS placeholder for an optimized <picture loading="lazy"> project photo -->
-        <div class="work__media" aria-hidden="true"></div>
+        <picture class="work__media">
+          <source type="image/avif" srcset="../assets/img/kontraktova-loft-640.avif 640w, ../assets/img/kontraktova-loft-960.avif 960w, ../assets/img/kontraktova-loft-1280.avif 1280w" sizes="(min-width: 1280px) 760px, (min-width: 720px) 62vw, 100vw">
+          <source type="image/webp" srcset="../assets/img/kontraktova-loft-640.webp 640w, ../assets/img/kontraktova-loft-960.webp 960w, ../assets/img/kontraktova-loft-1280.webp 1280w" sizes="(min-width: 1280px) 760px, (min-width: 720px) 62vw, 100vw">
+          <img src="../assets/img/kontraktova-loft-960.jpg" srcset="../assets/img/kontraktova-loft-640.jpg 640w, ../assets/img/kontraktova-loft-960.jpg 960w, ../assets/img/kontraktova-loft-1280.jpg 1280w" sizes="(min-width: 1280px) 760px, (min-width: 720px) 62vw, 100vw" width="1280" height="854" loading="lazy" decoding="async" alt="Kontraktova Loft — відкритий лофт-простір з полірованою бетонною підлогою та денним світлом з високих отворів.">
+        </picture>
         <div class="work__body">
           <h3 class="work__name">Kontraktova Loft</h3>
           <p class="util work__meta">2024 · Поділ, Київ · Інтер'єр</p>
