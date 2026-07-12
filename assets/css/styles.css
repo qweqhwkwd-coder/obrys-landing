@@ -131,17 +131,17 @@ img{max-width:100%;height:auto;display:block}
 }
 .hero__inner{ padding-block:clamp(6rem,18vw,10rem) clamp(3rem,8vw,5rem); }
 .hero__datum-marker{ margin:0 0 1.25rem; color:var(--brass); }
-.hero__eyebrow{ margin:0 0 .75rem; }
+.hero__eyebrow{ margin:0 0 .75rem; color:var(--stone); }
 .hero h1{
   margin:0 0 1rem;
   font-size:var(--fs-display);
-  color:var(--text);
+  color:var(--plaster);
 }
 .hero__lede{
   max-width:38ch;
   margin:0 0 2rem;
   font-size:clamp(1rem,1.6vw,1.1875rem);
-  color:var(--muted);
+  color:var(--stone);
 }
 
 /* ---------- Datum spine ---------- */
@@ -221,7 +221,7 @@ img{max-width:100%;height:auto;display:block}
 .trust__label{
   margin:0;
   font-size:var(--fs-body);
-  color:var(--stone);
+  color:var(--muted);
 }
 @media (min-width:720px){
   .trust__grid{ grid-template-columns:repeat(4,1fr); }
@@ -407,10 +407,10 @@ img{max-width:100%;height:auto;display:block}
   border-bottom:1px solid var(--line);
 }
 .recognition__name{
-  color:var(--stone);
+  color:var(--muted);
   font-size:clamp(1rem,1.4vw,1.125rem);
 }
-.recognition__meta{ color:var(--stone); }
+.recognition__meta{ color:var(--muted); }
 
 @media (min-width:720px){
   .recognition__list{ flex-direction:row; flex-wrap:wrap; border-top:none; }
