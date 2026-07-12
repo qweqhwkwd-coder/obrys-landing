@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="OBRYS">
+  <rect width="32" height="32" fill="#1A1917"/>
+  <circle cx="16" cy="15" r="8.25" fill="none" stroke="#EDE8E0" stroke-width="2.4"/>
+  <line x1="6" y1="24.5" x2="26" y2="24.5" stroke="#B08D4F" stroke-width="2.2" stroke-linecap="square"/>
+  <line x1="16" y1="21.5" x2="16" y2="27.5" stroke="#B08D4F" stroke-width="2.2" stroke-linecap="square"/>
+</svg>

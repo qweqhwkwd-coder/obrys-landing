@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://obrys.example/sitemap.xml

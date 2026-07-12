@@ -2,6 +2,11 @@
   "name": "obrys-landing",
   "private": true,
   "type": "module",
-  "scripts": { "test": "vitest run" },
-  "devDependencies": { "vitest": "^2.0.0" }
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.3",
+    "vitest": "^2.0.0"
+  }
 }
