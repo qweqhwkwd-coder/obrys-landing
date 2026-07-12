@@ -149,6 +149,68 @@ img{max-width:100%;height:auto;display:block}
   .datum-tick{ transition:none; }
 }
 
+/* ---------- Manifesto ---------- */
+.manifesto{
+  padding-block:clamp(5rem,14vw,9rem);
+}
+.manifesto h2{
+  max-width:20ch;
+  margin:0 0 1.5rem;
+}
+.manifesto__lede{
+  max-width:44ch;
+  margin:0;
+  font-size:clamp(1.0625rem,1.4vw,1.25rem);
+  color:var(--muted);
+}
+
+/* ---------- Trust ---------- */
+.trust{
+  padding-block:clamp(4rem,10vw,7rem);
+  border-top:1px solid var(--line);
+}
+.trust h2{
+  max-width:34ch;
+  margin:0 0 1rem;
+}
+.trust__lede{
+  max-width:54ch;
+  margin:0 0 3rem;
+  color:var(--muted);
+}
+.trust__grid{
+  display:grid;
+  grid-template-columns:1fr;
+  margin:0;
+  border-top:1px solid var(--line);
+}
+.trust__stat{
+  margin:0;
+  padding-block:1.75rem;
+  border-bottom:1px solid var(--line);
+}
+.trust__stat:last-child{ border-bottom:none; }
+.trust__value{
+  margin:0 0 .5rem;
+  font-size:clamp(1.75rem,4vw,2.75rem);
+  letter-spacing:normal;
+  color:var(--text);
+}
+.trust__label{
+  margin:0;
+  font-size:var(--fs-body);
+  color:var(--stone);
+}
+@media (min-width:720px){
+  .trust__grid{ grid-template-columns:repeat(4,1fr); }
+  .trust__stat{
+    border-bottom:none;
+    border-left:1px solid var(--line);
+    padding:1.75rem clamp(1rem,2vw,2rem);
+  }
+  .trust__stat:first-child{ border-left:none; padding-left:0; }
+}
+
 @media (max-width:720px){
   .datum{
     top:auto; left:0; right:0; bottom:0;
